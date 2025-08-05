@@ -1,0 +1,9 @@
+
+pytube
+youtube-transcript-api
+openai
+langchain
+faiss-cpu
+streamlit
+tiktoken
+python-dotenv
